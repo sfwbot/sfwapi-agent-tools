@@ -1,10 +1,21 @@
 {
   "name": "sfwapi",
-  "description": "SFW API nudity detection: a skill that knows when to use the API and how to integrate it safely, plus the MCP server with analyze_url for checking media from the agent.",
-  "version": "0.2.0",
+  "description": "SFW API NSFW and nudity detection: a skill for safe server-side integration plus the MCP server with analyze_url for checking images, GIFs and videos.",
+  "version": "0.2.1",
   "author": { "name": "SFW API", "url": "https://sfwapi.dev" },
   "homepage": "https://sfwapi.dev/docs/ai-agents",
   "repository": "https://github.com/sfwbot/sfwapi-agent-tools",
   "license": "MIT",
-  "keywords": ["nudity-detection", "nsfw", "content-moderation", "image-moderation", "mcp", "sfwapi"]
+  "keywords": [
+    "nudity-detection",
+    "nsfw",
+    "nsfw-detection",
+    "content-moderation",
+    "image-moderation",
+    "video-moderation",
+    "mcp",
+    "claude-code",
+    "cursor",
+    "sfwapi"
+  ]
 }

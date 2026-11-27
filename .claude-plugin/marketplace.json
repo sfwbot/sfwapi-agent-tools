@@ -2,17 +2,17 @@
   "name": "sfwapi-agent-tools",
   "owner": { "name": "SFW API", "url": "https://sfwapi.dev" },
   "metadata": {
-    "description": "Coding-agent tools for the SFW API nudity-detection service.",
-    "version": "0.2.0"
+    "description": "Coding-agent plugin, rules and MCP configuration for the SFW API NSFW and nudity-detection service.",
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "sfwapi",
       "source": "./",
-      "description": "Skill for integrating the SFW API: levels, policy, SDKs, error handling and privacy rules.",
-      "version": "0.2.0",
+      "description": "Skill and MCP server for integrating the SFW API: four content levels, policy verdicts, official SDKs, error handling and privacy rules.",
+      "version": "0.2.1",
       "category": "development",
-      "keywords": ["nudity-detection", "nsfw", "content-moderation", "image-moderation"]
+      "keywords": ["nudity-detection", "nsfw", "nsfw-detection", "content-moderation", "image-moderation", "mcp"]
     }
   ]
 }

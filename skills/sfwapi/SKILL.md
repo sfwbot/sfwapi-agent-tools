@@ -23,8 +23,9 @@ caller sends. One request, one answer, nothing stored.
    browser bundle, a mobile app or a repository. If the project has no key yet, tell the user to create
    one at https://sfwapi.dev/console (500 free credits a month, no card).
 2. **Client.** Prefer the official SDK: `npm install @sfwapi/sdk` (`SfwApi.analyzeUrl / analyzeFile /
-   analyzeBase64`, `evaluatePolicy`) or `pip install sfwapi` (`SfwApi` / `AsyncSfwApi` with `analyze_url /
-   analyze_bytes / analyze_file`). Otherwise call `POST https://api.sfwapi.dev/v1/analyze` with
+   analyzeBase64`, `evaluatePolicy`), `pip install sfwapi` (`SfwApi` / `AsyncSfwApi` with `analyze_url /
+   analyze_bytes / analyze_file`) or `dotnet add package SfwApi` (`SfwApiClient` with `AnalyzeUrlAsync /
+   AnalyzeFileAsync / AnalyzeBytesAsync / AnalyzeStreamAsync`). Otherwise call `POST https://api.sfwapi.dev/v1/analyze` with
    `Authorization: Bearer <key>` and exactly one of `url`, `base64`, or a multipart `file`.
 3. **Policy.** Send `policy: { block_level: 2 }` by default and make the level configurable (1 strict,
    2 default, 3 only explicit). Act on `policy.blocked`; do not re-derive thresholds from the scores.
